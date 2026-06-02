@@ -1,0 +1,80 @@
+.hero-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('Weather bg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  padding: 0 100px;
+}
+
+.hero-title {
+  color: #2e3664;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.hero-text {
+  color: #00072e;
+  font-size: 18px;
+  margin: 10px 0;
+  font-weight: 500;
+  font-family: "Comfortaa", sans-serif;
+}
+
+.hero-btn {
+  color: #ffffffd5;
+  background-color: #030d46ce;
+  padding: 5px 30px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: 0.3s ease;
+  font-size: 16px;
+}
+
+.hero-btn:hover {
+  transform: scaleX(1.1);
+  background-color: #030d46;
+  color: #fff;
+  font-size: 16px;
+}
+
+.sun {
+  position: absolute;
+  top: 60px;
+  right: 100px;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #ffdd00, #ff9900);
+  border-radius: 50%;
+  box-shadow: 0 0 40px rgba(255, 200, 0, 0.7);
+}
+
+
+@media (max-width: 768px) {
+  .hero-container {
+    overflow: hidden;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .sun {
+    width: 80px;
+    height: 80px;
+    top: 30px;
+    right: 40px;
+  }
+}
